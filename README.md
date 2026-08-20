@@ -300,6 +300,12 @@ Skill 会按步骤问你独特内容(文件名 / URL / 函数名),grep 所有 js
 
 ---
 
+## 🔗 相关资源
+
+- [awesome-claude-code-hooks](https://github.com/loqimean/awesome-claude-code-hooks) - Claude Code hooks 精选资源列表 (PreToolUse、PostToolUse、SessionStart、Notification、Stop 等)
+
+---
+
 ## 📬 联系方式
 
 - **GitHub**: [@fleurytian](https://github.com/fleurytian)
@@ -317,6 +323,12 @@ Skill 会按步骤问你独特内容(文件名 / URL / 函数名),grep 所有 js
 - 咪蒙文章的创作灵感
 - 美联储FRED数据库的开放数据
 - 所有提供反馈和建议的用户
+
+---
+
+## 🔗 相关资源
+
+- [awesome-claude-code-hooks](https://github.com/loqimean/awesome-claude-code-hooks) - Claude Code hooks 精选资源列表
 
 ---
 
